@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { Inbox as InboxIcon, Loader2 } from "lucide-react";
 import axios from "axios";
 
-const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
+const API = `${process.env.REACT_APP_BACKEND_URL || ""}/api`;
 const EASE = [0.16, 1, 0.3, 1];
 
 export default function Inbox() {

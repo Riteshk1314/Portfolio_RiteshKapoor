@@ -4,7 +4,7 @@ import { toast } from "sonner";
 import { PROFILE, RESUME_URL } from "@/data/content";
 import { Eyebrow, Magnetic, Roll, SplitText, useLocalTime } from "@/components/site/motion";
 
-const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
+const API = `${process.env.REACT_APP_BACKEND_URL || ""}/api`;
 
 const LINKS = [
     ["GitHub", PROFILE.github, "social-github"],
