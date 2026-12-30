@@ -4,20 +4,20 @@ import { AnimatePresence, motion } from "framer-motion";
 // Live illustrations of what each project does, drawn in code instead of stock photos.
 
 const SCRIPT = [
-    ["planner", "route(task) → researcher, writer"],
-    ["researcher", 'tool_call search("event ticket validation")'],
-    ["researcher", "3 sources ranked · handing off"],
-    ["writer", "streaming draft · token 214/512"],
-    ["orchestrator", "aggregate(3 agents) → 1 response ✓"],
+    ["supply", "match(dependencies, advisories) → hit"],
+    ["fix", "bump the affected dependency"],
+    ["controller", "run tests on the candidate"],
+    ["review", "diff + test evidence → approve"],
+    ["controller", "open PR → human review ✓"],
 ];
 const AGENTS = {
-    planner: { x: 80, y: 70, label: "Planner" },
-    researcher: { x: 320, y: 70, label: "Researcher" },
-    writer: { x: 200, y: 235, label: "Writer" },
-    orchestrator: { x: 200, y: 140, label: "Orchestrator" },
+    supply: { x: 80, y: 70, label: "Supply Chain" },
+    fix: { x: 320, y: 70, label: "Fix" },
+    review: { x: 200, y: 235, label: "Review" },
+    controller: { x: 200, y: 140, label: "Controller" },
 };
 
-export function AgentArt() {
+export function PatchArt() {
     const [step, setStep] = useState(0);
     const [chars, setChars] = useState(0);
     useEffect(() => {
@@ -38,11 +38,11 @@ export function AgentArt() {
     return (
         <div className="flex h-full flex-col">
             <svg viewBox="0 0 400 290" className="w-full flex-1" aria-hidden="true">
-                {["planner", "researcher", "writer"].map((k) => (
+                {["supply", "fix", "review"].map((k) => (
                     <line
                         key={k}
-                        x1={AGENTS.orchestrator.x}
-                        y1={AGENTS.orchestrator.y}
+                        x1={AGENTS.controller.x}
+                        y1={AGENTS.controller.y}
                         x2={AGENTS[k].x}
                         y2={AGENTS[k].y}
                         className="flow-line"
@@ -58,8 +58,8 @@ export function AgentArt() {
                                 <animate attributeName="stroke-opacity" from="0.6" to="0" dur="1.2s" repeatCount="indefinite" />
                             </circle>
                         )}
-                        <circle cx={a.x} cy={a.y} r={k === "orchestrator" ? 24 : 20} fill={active === k ? "#EF6A3E" : "#24211c"} stroke="rgba(237,232,222,0.3)" />
-                        <text x={a.x} y={a.y + (k === "writer" ? 40 : -32)} textAnchor="middle" fill="rgba(237,232,222,0.7)" fontFamily="Geist Mono, monospace" fontSize="11">
+                        <circle cx={a.x} cy={a.y} r={k === "controller" ? 24 : 20} fill={active === k ? "#EF6A3E" : "#24211c"} stroke="rgba(237,232,222,0.3)" />
+                        <text x={a.x} y={a.y + (k === "review" ? 40 : -32)} textAnchor="middle" fill="rgba(237,232,222,0.7)" fontFamily="Geist Mono, monospace" fontSize="11">
                             {a.label}
                         </text>
                     </g>

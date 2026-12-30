@@ -12,7 +12,7 @@ export const PROFILE = {
 export const HERO_LINES = ["RITESH", "KAPOOR"];
 
 export const HERO_SUB =
-    "I build full-stack platforms and multi-agent AI systems — from realtime LLM orchestration to ticketing platforms serving thousands of users.";
+    "I build full-stack platforms and multi-agent AI systems — from verified security-fix agents to ticketing platforms serving thousands of users.";
 
 export const MARQUEE_ITEMS = [
     "PYTHON",
@@ -34,11 +34,12 @@ export const PROJECTS = [
     {
         id: "project-card-1",
         index: "01",
-        title: "AgentStream",
-        kind: "Multi-Agent LLM Orchestration Platform",
+        title: "ProofPatch",
+        kind: "Multi-Agent System for Verified Security Fixes",
         description:
-            "A Python orchestration layer coordinating 3 locally-hosted LLMs as specialized agents — tool calling, task routing, agent-to-agent delegation and output aggregation into one coherent response, with a custom WebSocket protocol streaming every agent's tokens to the frontend in real time.",
-        tags: ["Python", "LangChain", "WebSockets", "SSE"],
+            "A multi-agent system that matches GitHub repo dependencies against security advisories and opens verified fix PRs for human review.",
+        tags: ["LangGraph", "LangSmith", "Groq"],
+        stat: "2nd place · Thapar Japan Hack",
         image:
             "https://images.pexels.com/photos/27141313/pexels-photo-27141313.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
         span: "featured",
@@ -149,19 +150,19 @@ export const ABOUT_BIO =
 export const RESUME_URL = "/RiteshKapoorResume.pdf";
 
 export const CASE_STUDIES = {
-    agentstream: {
-        slug: "agentstream",
+    proofpatch: {
+        slug: "proofpatch",
         overview:
-            "AgentStream is a multi-agent LLM orchestration platform built in Python. It coordinates 3 locally-hosted LLMs as specialized agents — handling tool calling, task routing, agent-to-agent delegation, turn-taking and output aggregation into one coherent response. A custom WebSocket streaming protocol delivers each agent's tokens to the frontend in real time, making multi-agent reasoning observable as it happens.",
+            "ProofPatch is a multi-agent system that matches GitHub repository dependencies against security advisories and opens verified fix PRs for human review. Built by a team of 4, it won 2nd place at Thapar Japan Hack (2,000+ applicants, 500 participants).",
         highlights: [
-            "Coordinated 3 locally-hosted LLMs as specialized agents with defined roles and turn-taking",
-            "Implemented tool calling, task routing and agent-to-agent delegation",
-            "Aggregated multi-agent outputs into a single coherent response",
-            "Engineered a custom WebSocket streaming protocol for real-time token delivery to the frontend",
+            "Won 2nd place at Thapar Japan Hack, with 2,000+ applicants and 500 participants",
+            "Co-built a three-agent LangGraph workflow with typed handoffs and repair loops",
+            "Scaled a single-repo proof of concept into a generic pipeline across 4 stacks: Python, npm, PHP and containers",
+            "Every fix is verified and opened as a PR for a human to review",
         ],
-        stack: ["Python", "LangChain", "WebSockets", "SSE", "Locally-hosted LLMs"],
+        stack: ["LangGraph", "LangSmith", "Groq"],
         live: null,
-        repo: PROFILE?.github || "https://github.com/Riteshk1314",
+        repo: "https://github.com/Riteshk1314/arigato-hack",
     },
     talkeys: {
         slug: "talkeys",

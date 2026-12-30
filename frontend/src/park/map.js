@@ -270,7 +270,7 @@ export function buildMap() {
 
     // ----- landmarks -----
     const projects = [
-        ["agentstream", 10.5, "AgentStream"],
+        ["proofpatch", 10.5, "ProofPatch"],
         ["talkeys", 15, "Talkeys"],
         ["fooddle", 19.5, "Fooddle"],
     ];

@@ -3,11 +3,11 @@ import { useNavigate } from "react-router-dom";
 import { motion, useMotionValueEvent, useScroll, useTransform } from "framer-motion";
 import { PROJECTS, CASE_STUDIES, LIVE_LINKS } from "@/data/content";
 import { Eyebrow, Magnetic, Roll, SplitText, useMedia } from "@/components/site/motion";
-import { AgentArt, OrdersArt, TicketArt } from "@/components/site/ProjectArt";
+import { PatchArt, OrdersArt, TicketArt } from "@/components/site/ProjectArt";
 
-const ART = { agentstream: AgentArt, talkeys: TicketArt, fooddle: OrdersArt };
+const ART = { proofpatch: PatchArt, talkeys: TicketArt, fooddle: OrdersArt };
 const FACTS = {
-    agentstream: ["3 local LLMs", "live token streaming"],
+    proofpatch: ["2nd place, Japan Hack", "4 stacks"],
     talkeys: ["3,500+ users", "99.9% uptime at peak"],
     fooddle: ["5,000+ users", "10,000+ orders"],
 };

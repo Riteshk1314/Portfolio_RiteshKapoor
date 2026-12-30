@@ -4,7 +4,7 @@ import { EDUCATION } from "@/data/content";
 import { Eyebrow, SplitText } from "@/components/site/motion";
 
 const STATEMENT =
-    "I'm a Computer Science undergrad at Thapar who ships real products — ticketing and delivery platforms used by thousands, multi-agent LLM systems that stream their thinking live, and half a million grievance records turned into decisions at Axis Bank.";
+    "I'm a Computer Science undergrad at Thapar who ships real products — ticketing and delivery platforms used by thousands, multi-agent LLM systems that open verified security fixes, and half a million grievance records turned into decisions at Axis Bank.";
 const EMPHASIS = new Set(["real", "thousands,", "live,", "decisions"]);
 
 function Word({ children, progress, range, em }) {

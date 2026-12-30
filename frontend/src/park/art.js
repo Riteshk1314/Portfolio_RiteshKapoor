@@ -383,7 +383,7 @@ function billboard(title, accent, motif) {
 }
 
 const MOTIFS = {
-    agentstream: (p) => {
+    proofpatch: (p) => {
         const nodes = [
             [16, 10],
             [28, 7],
@@ -979,7 +979,7 @@ export function buildSprites() {
     S.bench = [bench()];
     S.sign = [signpost(), signpost("SITE >")];
     S.billboard = {
-        agentstream: billboard("AGENTSTREAM", "#0369a1", MOTIFS.agentstream),
+        proofpatch: billboard("PROOFPATCH", "#0369a1", MOTIFS.proofpatch),
         talkeys: billboard("TALKEYS", "#b45309", MOTIFS.talkeys),
         fooddle: billboard("FOODDLE", "#15803d", MOTIFS.fooddle),
     };
